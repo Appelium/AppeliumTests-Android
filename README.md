@@ -37,6 +37,6 @@ Then let your test classes extend `BaseTest`. You find the API key in the settin
 
 ## Documentation
 
-The [developer portal](https://developer.appelium.com/documentation/tests/android/integration/) describes the options, test plan names, tests on several devices or with Test Orchestrator, [console logs](https://developer.appelium.com/documentation/tests/android/console-logs/) and [network logs](https://developer.appelium.com/documentation/tests/android/network-logs/). The [release notes](https://developer.appelium.com/release-notes/) list what each version adds.
+The [developer portal](https://developer.appelium.com/documentation/tests/android/integration/) describes the options, test plan names, tests on several devices or with Test Orchestrator, [console logs](https://developer.appelium.com/documentation/tests/console-logs/) and [network logs](https://developer.appelium.com/documentation/tests/network-logs/). The [release notes](https://developer.appelium.com/release-notes/) list what each version adds.
 
 To see the console logs, network logs and crashes of the app in each test report, also add [AppeliumFeedback for Android](https://github.com/Appelium/AppeliumFeedback-Android) to the app. For iOS UI tests, see [AppeliumTests for iOS](https://github.com/Appelium/AppeliumTests) and its [integration guide](https://developer.appelium.com/documentation/tests/ios/integration/).
